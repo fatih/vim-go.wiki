@@ -24,8 +24,8 @@ Lint your current file, suggestions are listed in quickfix window
 
 Open relevant Godoc under your cursor or give package name
 
-	:Godoc
-	:Godoc <identifier>
+	:GoDoc
+	:GoDoc <identifier>
 
 Fmt your file explicitly
 
@@ -78,26 +78,26 @@ or for a selected idenfifier:
 
 Describe the expression at the current point:
 
-	:GoOracleDescribe
+	:GoDescribe
 
 Show possible callees of the function call at the current point:
 
-	:GoOracleCallees
+	:GoCallees
 
 Show the set of callers of the function containing the current point:
 
-	:GoOracleCallers
+	:GoCallers
 
 Show the callgraph of the current program:
 
-	:GoOracleCallgraph
+	:GoCallgraph
 
 Describe the 'implements' relation for types in the package containing the
 current point:
 
-	:GoOracleImplements
+	:GoImplements
 
 Enumerate the set of possible corresponding sends/receives for this channel
 receive/send operation:
 
-	:GoOracleChannelPeers
+	:GoChannelPeers
