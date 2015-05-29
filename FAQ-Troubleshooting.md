@@ -10,7 +10,7 @@ months under heavy go development environment.
 Give it a try. I hope you like it. Feel free to contribute to the project.
 
 
-## Not an editor command
+## I get "not an editor command" error when I invoke :GoXXX
 
 This happens if vim-go is not installed properly. Be sure you have added this line into your `.vimrc`:
 
@@ -18,9 +18,9 @@ This happens if vim-go is not installed properly. Be sure you have added this li
 filetype plugin indent on
 ```
 
-## Command not found
+## I get a "command not found" error when I invoke :GoXXX
 
-If trying to use `:GoDef`,  `:GoInfo` and get a `command not found`, check that you have the binaries installed by using: `:GoInstallBinaries`
+If you try to call `:GoDef`,  `:GoInfo` and get a `command not found`, check that you have the binaries installed by using: `:GoInstallBinaries`
 
 Before opening vim, check your current `$PATH`:
 
