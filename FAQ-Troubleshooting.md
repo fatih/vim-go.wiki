@@ -1,3 +1,15 @@
+## Why another plugin?
+
+This plugin/package is born mainly from frustration. I had to re-install my Vim
+plugins and especially for Go I had to install a lot of separate different
+plugins, setup the necessary binaries to make them work together and hope not
+to lose them again. Lots of plugins out there lack proper settings.
+This plugin is improved and contains all my fixes/changes that I'm using for
+months under heavy go development environment.
+
+Give it a try. I hope you like it. Feel free to contribute to the project.
+
+
 ## Not an editor command
 
 This happens if vim-go is not installed properly. Be sure you have added this line into your `.vimrc`:
@@ -20,9 +32,6 @@ If problem persists and you are using maybe 'csh' or other shell, try adding thi
 
     set shell=/bin/sh
     
-
-
-
 
 ## I'm using Fish shell but have some problems using Vim-go
 
