@@ -52,3 +52,10 @@ into your .vimrc (on the top of the file):
 or
 
 	set shell='/bin/sh'
+
+## Go tools use a different $GOPATH than what VIM started with.
+
+Check the sourcing order of your shell. For example in ZSH `.zshenv` applies even to non-interactive shells, which VIM uses to run all the GO tools. Values set in such file will override the shell which VIM started with. You can try one of the following:
+
+* Move your $GOPATH settings to the right files that is not sourced by non-interactive shells or...
+* Set your VIM's `shell` variable to a different shell `set shell='/bin/sh'`
