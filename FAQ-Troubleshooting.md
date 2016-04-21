@@ -59,3 +59,11 @@ Check the sourcing order of your shell. For example in ZSH `.zshenv` applies eve
 
 * Move your $GOPATH settings to the right files that is not sourced by non-interactive shells or...
 * Set your VIM's `shell` variable to a different shell `set shell='/bin/sh'`
+
+## Vim becomes sluggish while editing Go files
+
+Don't enable these options:
+
+	let g:go_highlight_structs = 0
+	let g:go_highlight_interfaces = 0
+	let g:go_highlight_operators = 0
