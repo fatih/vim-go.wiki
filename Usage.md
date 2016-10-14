@@ -37,7 +37,7 @@ Go to a declaration under your cursor or identifier
 	:GoDef <identifier>
 
 Build and run your current main package. By default all main files in your
-current directory are used. Use `:Gorun %` to use only for your current file.
+current directory are used. Use `:GoRun %` to use only for your current file.
 
 	:GoRun 
 	:GoRun <expand>
