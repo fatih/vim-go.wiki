@@ -2,6 +2,10 @@
 
 Tutorial for vim-go. A simple tutorial on how to install and use vim-go.
 
+Both Go and vim-go have changed significantly since this was originally written. The tutorial is still mostly accurate, but some details have changed. If you find something that is inaccurate, missing, or otherwise out of date please open an issue so it can be addressed.
+
+One of the most noticeable changes in the ecosystem since this tutorial was written is the introduction of Go modules. The tutorial does not yet explain some of the differences in behavior of the go tool and other community provided tools in [GOPATH mode vs module aware mode](https://golang.org/cmd/go/#hdr-Module_support). The vast majority of vim-go features work as described here with the exception of commands that rely on `guru`. `guru` _only_ works as expected in [GOPATH mode](https://golang.org/cmd/go/#hdr-Module_support). Other commands may require the use of `gopls`, and many options have been added to vim-go to control whether `gopls` or the traditional tool is used under the hood. Please reference vim-go's help (`:help vim-go`) when in doubt.
+
 # Table of Contents
 
 1. [Quick Setup](#quick-setup)
