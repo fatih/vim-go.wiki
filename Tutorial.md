@@ -1906,9 +1906,12 @@ renaming, so it only should rename identifiers that are part of the AST (it
 should not rename for example identifiers in other non Go files, say build
 scripts)
 
-There is a tool that does renaming for you, which is called `gorename`.
-`vim-go` uses the `:GoRename` command to use `gorename` under the hood.  Let us
-change `main.go` to the following content:
+`Vim-go` supports two tools to rename identifiers: `gorename` and `gopls`. It currently uses `gorename` by default.
+
+You can set which tool is used by configuring `g:go_rename_command` (see `:help g:go_rename_command`).
+`gorename` only works in GOPATH mode. `gopls` can be used to rename in both GOPATH mode and module aware mode and will be the default tool used to rename soon.
+
+Let us change `main.go` to the following content:
 
 ```go
 package main
